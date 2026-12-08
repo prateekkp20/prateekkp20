@@ -1,7 +1,6 @@
 # Hello world 👋
 ## I am Prateek Kumar Pandey.
 - 🤔 I’m looking for help with a lot of things in life :neutral_face:
-<hr>
 
 ##  Connect with me:
 <!-- [Facebook](https://www.facebook.com/prateek.kumarpandey.18/)
@@ -18,4 +17,3 @@
  <img src="https://img.shields.io/github/followers/prateekkp20?label=follow&style=social" />
  </a>
 </p>
-<hr>
